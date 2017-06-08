@@ -1,4 +1,4 @@
-Welcome to the travel-delta wiki!
+## Welcome to the travel-delta wiki!
 
 This project has been under-construction for several months now. The idea first surfaced summer of 2016 and development barely began in May of 2017. The plan continues to evolve every day with new and exciting ideas.
 
